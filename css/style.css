@@ -122,6 +122,17 @@ section h2 {
     display: block;
 }
 
+.hero-text {
+    max-width: 550px;
+}
+
+.quote {
+    margin-top: 15px;
+    color: #cfc9da;
+    font-size: 18px;
+    font-style: italic;
+}
+
 
 /* =========================
    ABOUT
