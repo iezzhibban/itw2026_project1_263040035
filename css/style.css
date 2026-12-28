@@ -204,6 +204,20 @@ section h2 {
     transition: 0.3s;
 }
 
+.project-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: block;
+    transition: 0.3s;
+}
+
+.project-item:hover img {
+    transform: scale(1.03);
+}
+
 .project-item:hover {
     transform: translateY(-5px);
     border-color: #a970ff;
