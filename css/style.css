@@ -157,35 +157,48 @@ section h2 {
    SKILLS
 ========================= */
 
-#skills {
+.skills-list {
     display: flex;
-    flex-direction: column;
+    align-items: flex-start;
     justify-content: center;
-}
-
-#skills ul {
-    display: flex;
+    gap: 50px;
     flex-wrap: wrap;
-    gap: 15px;
-    list-style: none;
+    
 }
 
-#skills li {
-    padding: 12px 22px;
+.skill-item {
+    width: 120px;
+    padding: 20px 10px;
 
     background-color: #1d1435;
     border: 1px solid #3b2861;
-    border-radius: 8px;
+    border-radius: 12px;
 
-    color: #d8bfff;
-
+    text-align: center;
     transition: 0.3s;
 }
 
-#skills li:hover {
-    background-color: #a970ff;
-    color: #ffffff;
-    transform: translateY(-3px);
+.skill-item img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.skill-item p {
+    color: #cfc9da;
+    font-size: 14px;
+    margin: 0;
+}
+
+.skill-item:hover {
+    transform: translateY(-7px);
+    border-color: #a970ff;
+    box-shadow: 0 0 20px rgba(169, 112, 255, 0.15);
+}
+
+.skill-item:hover img {
+    transform: scale(1.1);
 }
 
 
@@ -376,6 +389,5 @@ footer {
     #about p {
         font-size: 16px;
     }
-}
 
     
