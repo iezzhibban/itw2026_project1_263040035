@@ -13,8 +13,8 @@ Website portofolio pribadi
 ## AI Log
 | Tanggal    | Tool    | Untuk apa                         | Yang saya ambil                  |
 |------------|---------|-----------------------------------|----------------------------------|
-| 2026-12-28 | ChatGPT | Crop foto agar tidak terpotong    | `object-fit: cover`, saya pakai  |
+| 2026-12-28 | ChatGPT | Crop foto agar tidak terpotong    | `object-fit: cover`,             |
 | 2026-12-28 | ChatGPT | Rapikan jarak foto dan teks       | Nilai `gap`, saya sesuaikan      |
 | 2026-12-29 | ChatGPT | Samakan tinggi kartu proyek       | Aturan `aspect-ratio`, saya coba |
-| 2026-12-29 | ChatGPT | Hover zoom halus di gambar        | Transisi CSS, saya pangkas       |
+| 2026-12-29 | ChatGPT | Hover zoom halus di gambar        | Transisi CSS,                    |
 
